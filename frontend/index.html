@@ -58,16 +58,12 @@ function login() {
     alert(error.message);
   });
 }
+alert("TESTE RENDER: JAVASCRIPT CARREGADO!");
 document.addEventListener("keydown", function(event) {
-
-  if (
-    event.ctrlKey &&
-    event.shiftKey &&
-    event.key.toLowerCase() === "q"
-  ) {
-    event.preventDefault();
-    window.location.href = "admin.html";
-  }
+    if (event.ctrlKey && event.shiftKey && event.key.toLowerCase() === "q") {
+        alert("ATALHO DETECTADO!");
+        window.location.href = "/admin.html";
+    }
 });
 </script>
 </body>
